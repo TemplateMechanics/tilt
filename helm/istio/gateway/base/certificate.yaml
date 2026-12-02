@@ -39,6 +39,7 @@ spec:
     - auth.localhost
     - azurite.localhost
     - backstage.localhost
+    - beetly.localhost
     - cert-manager.localhost
     - client.localhost
     - dapr.localhost
