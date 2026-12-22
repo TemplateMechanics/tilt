@@ -6,4 +6,8 @@ metadata:
   namespace: flux-system
 spec:
   interval: 1h
-  url: https://istio-release.storage.googleapis.com/charts
+  # Istio's old Google Cloud Storage bucket (istio-release.storage.googleapis.com)
+  # answers 403 since Istio left GCP in December 2026, and Flux then reports
+  # only "no artifact available" on every Istio release, not the 403.
+  # blob.istio.io serves every version and redirects to the new store.
+  url: https://blob.istio.io/istio-release/charts
